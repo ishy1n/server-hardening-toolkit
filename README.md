@@ -59,13 +59,13 @@
 <!-- 2. Закиньте туда скриншоты -->
 <!-- 3. Используйте синтаксис: ![Название](путь_к_картинке) -->
 
-![Блокировка слияния PR](tests/merge-blocked.png)
+![Блокировка слияния PR](assets/merge-blocked.png)
 > *На скриншоте: Система Branch Protection блокирует слияние PR из-за проваленных проверок SAST и Trivy.*
 
 **2. Отчеты сканеров во вкладке Security**
 Результаты сканирования (SARIF) интегрированы в GitHub Security Tab, что позволяет быстро анализировать проблемы.
 
-![Отчеты Trivy в Security](tests/trivy-report.png)
+![Отчеты Trivy в Security](assets/trivy-report.png)
 > *На скриншоте: Trivy обнаружил мисконфигурацию DS002 (Image user should not be root) в Dockerfile.*
 
 ---
