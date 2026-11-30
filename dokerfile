@@ -1,0 +1,19 @@
+FROM ubuntu:24.04
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    bash curl ufw fail2ban openssh-server \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN useradd -m -s /bin/bash hardener
+
+WORKDIR /app
+COPY linux/ /app/linux/
+COPY windows/ /app/windows/
+COPY tests/ /app/tests/
+
+RUN chmod -R +x /app/linux/
+
+USER hardener
+
+ENTRYPOINT ["bash", "/app/linux/01-ssh-hardening.sh"]
+CMD ["--dry-run"]
