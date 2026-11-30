@@ -32,8 +32,8 @@ jobs:
       - name: Run Semgrep SAST scan
         run: |
           semgrep scan \
+            --config p/bash \
             --config p/security-audit \
-            --config p/owasp-top-ten \
             --severity ERROR \
             --error \
             --json \
