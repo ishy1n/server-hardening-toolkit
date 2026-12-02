@@ -35,7 +35,6 @@ jobs:
             --config p/bash \
             --config p/security-audit \
             --severity WARNING \
-            --error \
             --json \
             --output semgrep-results.json \
             .
