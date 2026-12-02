@@ -19,7 +19,7 @@ jobs:
     steps:
       # ШАГ 1: Скачиваем репозиторий ВСЕГДА (это должно быть первым)
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       # ШАГ 2: Проверяем, какие файлы изменились
       - name: Get changed files
