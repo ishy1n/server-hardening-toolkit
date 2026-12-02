@@ -26,7 +26,7 @@ jobs:
     name: SAST (Semgrep)
     runs-on: ubuntu-latest
     container:
-      image: semgrep/semgrep
+      image: semgrep/semgrep:1.85.0
     steps:
       - uses: actions/checkout@v4
       - name: Run Semgrep SAST scan
