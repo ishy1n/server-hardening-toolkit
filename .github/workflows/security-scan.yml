@@ -34,7 +34,7 @@ jobs:
           semgrep scan \
             --config p/bash \
             --config p/security-audit \
-            --severity ERROR \
+            --severity WARNING \
             --error \
             --json \
             --output semgrep-results.json \
